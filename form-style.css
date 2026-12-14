@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.page-container {
+    width: 85%;
+    margin: 20px auto;
+    border: 1px solid black;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border-bottom: 1px solid black;
+}
+
+.nav-links {
+    display: flex;
+    gap: 16px;
+}
+
+.main-content {
+    padding: 16px;
+}
+
+.intro-section {
+    margin-bottom: 16px;
+}
+
+.intro-section p {
+    margin-top: 6px;
+}
+
+.connect-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    padding: 14px 16px;
+    border: 1px solid black;
+}
+
+.form-group legend {
+    padding: 0 8px;
+}
+
+.field-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.field-row:last-child {
+    margin-bottom: 0;
+}
+
+.field-row > label,
+.field-row > span {
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.field-row > input[type="text"],
+.field-row > input[type="email"],
+.field-row > input[type="tel"],
+.field-row > input[type="date"],
+.field-row > select,
+.field-row > textarea {
+    width: 100%;
+    padding: 6px 8px;
+}
+
+.choice-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.choice-group label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.button-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.button-row input {
+    padding: 8px 18px;
+}
+
+.site-footer {
+    padding: 12px 16px;
+    border-top: 1px solid black;
+}
