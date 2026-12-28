@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>QuickBite Fast Food - Menu</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 90%;
+      margin: 0 auto;
+      padding: 20px 0;
+    }
+
+    header {
+      padding: 20px;
+      margin-bottom: 10px;
+      border: 1px solid black;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      padding: 10px 20px;
+      margin-bottom: 20px;
+      border: 1px solid black;
+    }
+
+    .intro {
+      padding: 15px 20px;
+      margin-bottom: 20px;
+      border: 1px solid black;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      padding: 15px;
+      border: 1px solid black;
+    }
+
+    article {
+      padding: 10px;
+      border: 1px solid black;
+    }
+
+    aside {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      padding: 15px;
+      border: 1px solid black;
+    }
+
+    aside section {
+      padding: 10px;
+      border: 1px solid black;
+    }
+
+    footer {
+      padding: 15px 20px;
+      margin-top: 10px;
+      border: 1px solid black;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>QuickBite Fast Food</h1>
+    <p>Fresh, hot, and fast.</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#burgers">Burgers</a>
+    <a href="#sides">Sides</a>
+    <a href="#drinks">Drinks</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="intro">
+    <h2>Welcome to QuickBite</h2>
+    <p>Open daily from 10:00 AM to 11:00 PM. Dine-in and takeaway available.</p>
+  </section>
+
+  <div class="layout">
+    <main>
+      <h2>Menu</h2>
+
+      <article id="burgers">
+        <h3>Classic Beef Burger - Rs. 199</h3>
+        <p>Grilled patty, lettuce, tomato, cheese, and house sauce in a toasted bun.</p>
+      </article>
+
+      <article>
+        <h3>Crispy Chicken Burger - Rs. 179</h3>
+        <p>Breaded chicken fillet, mayo, and pickles.</p>
+      </article>
+
+      <article id="sides">
+        <h3>Loaded Cheese Fries - Rs. 129</h3>
+        <p>Golden fries topped with melted cheese and jalapenos.</p>
+      </article>
+
+      <article>
+        <h3>Spicy Veggie Wrap - Rs. 149</h3>
+        <p>Grilled vegetables, spicy sauce, and lettuce wrapped in a tortilla.</p>
+      </article>
+
+      <article id="drinks">
+        <h3>Iced Cola / Lemon Soda - Rs. 69</h3>
+        <p>Served chilled in a 350ml cup.</p>
+      </article>
+    </main>
+
+    <aside>
+      <section>
+        <h3>Today's Special</h3>
+        <p>Combo Deal: Any Burger + Fries + Drink for Rs. 299.</p>
+      </section>
+
+      <section>
+        <h3>Quick Info</h3>
+        <ul>
+          <li>Free Wi-Fi inside</li>
+          <li>Cash &amp; UPI accepted</li>
+          <li>Average wait: 8 mins</li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <footer id="contact">
+    <p>123 Main Street, City Center | Phone: 98765-43210</p>
+    <p>&copy; 2026 QuickBite Fast Food. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
